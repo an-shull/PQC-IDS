@@ -1,0 +1,34 @@
+{
+  "classification_report": {
+    "0": {
+      "precision": 0.88,
+      "recall": 1.0,
+      "f1-score": 0.9361702127659575,
+      "support": 88.0
+    },
+    "1": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 12.0
+    },
+    "accuracy": 0.88,
+    "macro avg": {
+      "precision": 0.44,
+      "recall": 0.5,
+      "f1-score": 0.46808510638297873,
+      "support": 100.0
+    },
+    "weighted avg": {
+      "precision": 0.7744,
+      "recall": 0.88,
+      "f1-score": 0.8238297872340425,
+      "support": 100.0
+    }
+  },
+  "cv_f1_macro": [
+    0.4681528662420382,
+    0.46645367412140576,
+    0.46794871794871795
+  ]
+}

@@ -1,0 +1,32 @@
+# ── Python 3.10+ required (uses X | Y union syntax) ──────────────────────────
+# System dependencies (install separately, not via pip):
+#   tshark/Wireshark: https://www.wireshark.org/download.html
+#   PostgreSQL 14+:   https://www.postgresql.org/download/
+
+# Web framework
+fastapi==0.115.0
+uvicorn[standard]==0.30.6
+
+# Data validation and settings
+pydantic==2.9.2
+pydantic-settings==2.5.2
+python-dotenv>=1.0.0
+
+# Database
+sqlalchemy==2.0.35
+psycopg2-binary==2.9.9
+
+# Data processing
+pandas==2.2.3
+numpy==2.1.1
+
+# Machine learning
+scikit-learn==1.5.2
+xgboost==2.1.1
+joblib==1.4.2
+
+# Packet capture (requires tshark installed on system)
+pyshark==0.6
+
+# File upload support
+python-multipart==0.0.9

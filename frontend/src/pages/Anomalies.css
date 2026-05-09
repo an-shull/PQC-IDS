@@ -1,0 +1,79 @@
+.anomalies-page { padding: 40px; max-width: 1400px; margin: 0 auto; }
+
+.page-header { display: flex; align-items: flex-start; justify-content: space-between; margin-bottom: 32px; }
+.page-eyebrow { font-size: 11px; letter-spacing: 0.2em; color: var(--accent); margin-bottom: 8px; }
+.page-title { font-family: var(--font-display); font-size: 36px; font-weight: 800; color: var(--text); margin-bottom: 6px; }
+.page-sub { font-size: 13px; color: var(--text2); }
+
+.export-btn {
+  padding: 10px 20px; background: var(--bg3); border: 1px solid var(--border2);
+  border-radius: 8px; color: var(--text); font-family: var(--font-mono);
+  font-size: 12px; cursor: pointer; transition: all 0.15s;
+}
+.export-btn:hover { border-color: var(--accent); color: var(--accent); }
+
+.summary-bar { display: flex; gap: 12px; margin-bottom: 24px; }
+.sev-count {
+  display: flex; flex-direction: column; align-items: center;
+  padding: 14px 24px; border-radius: 10px; border: 1px solid;
+  min-width: 80px;
+}
+.sev-count.sev-critical { background: rgba(255,71,87,0.08); border-color: rgba(255,71,87,0.3); }
+.sev-count.sev-high { background: rgba(255,165,2,0.08); border-color: rgba(255,165,2,0.3); }
+.sev-count.sev-medium { background: rgba(0,212,255,0.06); border-color: rgba(0,212,255,0.2); }
+.sev-count.sev-low { background: rgba(46,213,115,0.06); border-color: rgba(46,213,115,0.2); }
+.sev-n { font-family: var(--font-display); font-size: 24px; font-weight: 700; }
+.sev-count.sev-critical .sev-n { color: var(--danger); }
+.sev-count.sev-high .sev-n { color: var(--warning); }
+.sev-count.sev-medium .sev-n { color: var(--accent); }
+.sev-count.sev-low .sev-n { color: var(--success); }
+.sev-label { font-size: 10px; letter-spacing: 0.1em; color: var(--text3); margin-top: 4px; }
+
+.toolbar { margin-bottom: 20px; }
+.search-input {
+  width: 360px; padding: 10px 16px; background: var(--bg2);
+  border: 1px solid var(--border); border-radius: 8px;
+  color: var(--text); font-family: var(--font-mono); font-size: 13px;
+}
+.search-input:focus { outline: none; border-color: var(--accent); }
+
+.anomaly-list { display: flex; flex-direction: column; gap: 8px; }
+.anomaly-card {
+  display: flex; align-items: center; gap: 24px;
+  background: var(--bg2); border: 1px solid var(--border);
+  border-radius: 10px; padding: 16px 20px;
+  border-left: 3px solid;
+  transition: background 0.15s;
+}
+.anomaly-card:hover { background: var(--bg3); }
+.sev-border-critical { border-left-color: var(--danger); }
+.sev-border-high { border-left-color: var(--warning); }
+.sev-border-medium { border-left-color: var(--accent); }
+.sev-border-low { border-left-color: var(--success); }
+
+.anomaly-left { display: flex; align-items: center; gap: 12px; min-width: 180px; }
+.sev-badge { padding: 3px 8px; border-radius: 4px; font-size: 10px; font-weight: 600; letter-spacing: 0.08em; }
+.sev-badge.sev-critical { background: rgba(255,71,87,0.15); color: var(--danger); }
+.sev-badge.sev-high { background: rgba(255,165,2,0.15); color: var(--warning); }
+.sev-badge.sev-medium { background: rgba(0,212,255,0.1); color: var(--accent); }
+.sev-badge.sev-low { background: rgba(46,213,115,0.1); color: var(--success); }
+.anomaly-label { font-size: 13px; color: var(--text); }
+
+.anomaly-scores { display: flex; gap: 24px; }
+.score-item { display: flex; flex-direction: column; gap: 2px; }
+.score-label { font-size: 10px; color: var(--text3); letter-spacing: 0.08em; }
+.score-val { font-size: 14px; color: var(--text); }
+.score-val.critical { color: var(--danger); }
+.score-val.high { color: var(--warning); }
+.score-val.medium { color: var(--accent); }
+
+.anomaly-reasons { display: flex; gap: 6px; flex-wrap: wrap; margin-left: auto; }
+.reason-tag { padding: 3px 10px; background: var(--bg3); border: 1px solid var(--border2); border-radius: 20px; font-size: 11px; color: var(--text2); }
+.reason-empty { font-size: 11px; color: var(--text3); }
+
+.pagination { display: flex; align-items: center; gap: 16px; margin-top: 24px; font-size: 13px; color: var(--text2); }
+.pagination button { padding: 8px 16px; background: var(--bg2); border: 1px solid var(--border); border-radius: 6px; color: var(--text); font-family: var(--font-mono); font-size: 12px; cursor: pointer; }
+.pagination button:disabled { opacity: 0.3; cursor: default; }
+
+.loading-msg, .empty-msg, .err-msg { padding: 48px; text-align: center; color: var(--text2); font-size: 14px; }
+.err-msg { color: var(--danger); }

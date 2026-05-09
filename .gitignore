@@ -1,0 +1,30 @@
+# Environment
+.env
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+
+# Trained ML models (too large for git, retrain locally)
+models/*.joblib
+
+# Sample and captured data
+backend/pqc_ids/data/
+*.pcap
+*.pcapng
+*.csv
+
+# Frontend
+frontend/node_modules/
+frontend/build/
+
+# IDE
+.vscode/settings.json
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
